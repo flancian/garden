@@ -1,8 +1,8 @@
 # Tmux Window Index
 
-- **Updated**: 2026-12-05T16:53:25Z
+- **Updated**: 2026-12-05T16:53:57Z
 - **Hosts**: `tara` (114), `paramita` (37)
-- **Total unique windows**: 151 (150 pending LLM summary)
+- **Total unique windows**: 151 (151 pending LLM summary)
 
 | Project | Host | Target | Window | Path | Cmd | Summary | Jump |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16,7 +16,7 @@
 | agora-server | tara | `agy:90` | nagora-spatial | `~/agora-server` | `agy` | Friendly Casual Greeting | `become tara agy:90` |
 | agora-server | tara | `agy:115` | agora-openrouter | `~/agora-server` | `agy` | OpenRouter Python API Script | `become tara agy:115` |
 | anagora.org | tara | `agy:1` | anagora.org | `~` | `agy` | Investigating Anagora.org Worker Load | `become tara agy:1` |
-| Bargallo Project | paramita | `0:22` | bargallo-project | `~/Bargallo_Project` | `agy` | Bargallo manuscript digitization and recent conversation analysis | `become paramita 0:22` |
+| Bargallo_Project | paramita | `0:22` | bargallo-project | `~/Bargallo_Project` | `agy` | Analyze Recent Conversation History — hello my friend! could you please analyze all our past conversations in this computer and present a... | `become paramita 0:22` |
 | beeper-bridge | tara | `0-351:146` | beeper-bridge | `~` | `bash` | bash (~): Gdk-Message: 20:07:35.376: Error reading events from display: Broken pipe | `become tara 0-351:146` |
 | beeper-clipboard | tara | `agy:28` | beeper-clipboard | `~` | `agy` | Beeper Paste Bug Six Digit Number — I have the weirdest bug *only with beeper*, in two computers. sometimes when I try to paste into beep... | `become tara agy:28` |
 | bitwaescherei | tara | `agy:29` | bitwaescherei | `~` | `agy` | Updating GitHub Repository Index — ahoy there! I'd like to make my first change from this computer on https://github.com/bitwaescherei/bi... | `become tara agy:29` |
