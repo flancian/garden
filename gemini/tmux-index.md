@@ -1,6 +1,6 @@
 # Tmux Window Index
 
-- **Updated**: 2026-12-05T16:53:57Z
+- **Updated**: 2026-12-05T16:54:23Z
 - **Hosts**: `tara` (114), `paramita` (37)
 - **Total unique windows**: 151 (151 pending LLM summary)
 
@@ -8,7 +8,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | agora-bridge | tara | `0-351:3` | agora-bridge-srv | `~/agora-bridge` | `bash` | bash (~/agora-bridge): [2026-10-09 19:52:08 +0200] [897417] [INFO] Handling signal: winch | `become tara 0-351:3` |
 | agora-bridge | tara | `0-351:8` | playlist-gen | `~/agora-bridge` | `node` | node (~/agora-bridge): ~/agora-bridge (main*) no sandbox (see /docs) Auto (Gemini 3) /model \| 349.2 MB | `become tara 0-351:8` |
-| agora-server | tara | `0-351:6` | agora-server-srv | `~/agora-server` | `bash` | bash (~/agora-server): 21.226.42 - - [05/Dec/2026 17:53:11] "GET / HTTP/1.0" 200 - | `become tara 0-351:6` |
+| agora-server | tara | `0-351:6` | agora-server-srv | `~/agora-server` | `bash` | bash (~/agora-server): 21.226.42 - - [05/Dec/2026 17:54:11] "GET / HTTP/1.0" 200 - | `become tara 0-351:6` |
 | agora-server | tara | `0-351:19` | vim-2026-02-28 | `~/agora-server` | `bash` | bash (~/agora-server): ~/garden/2026-02-28.md 3,17 All | `become tara 0-351:19` |
 | agora-server | tara | `0-351:76` | opencode 0 | `~/agora-server` | `opencode` | opencode (~/agora-server): /home/flancian/agora-server 362.5K (36%) · $0.58 ctrl+p commands | `become tara 0-351:76` |
 | agora-server | tara | `agy:14` | semantic-search | `~/agora-server` | `agy` | Agora Semantic Search V2 | `become tara agy:14` |
