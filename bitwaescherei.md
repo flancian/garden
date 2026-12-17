@@ -1,3 +1,3 @@
 - #go https://bitwaescherei.ch
-- #git https://github.com/bitwaescherei/bitwaescherei/actions
+- #git https://github.com/bitwaescherei/bitwaescherei
 - #actions https://github.com/bitwaescherei/bitwaescherei/actions
