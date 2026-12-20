@@ -1,6 +1,6 @@
 # Tmux Window Index
 
-- **Updated**: 2026-12-20T16:07:23Z
+- **Updated**: 2026-12-20T16:09:30Z
 - **Hosts**: `tara` (123), `paramita` (40)
 - **Total unique windows**: 163 (163 pending LLM summary)
 
@@ -8,14 +8,14 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | agora-bridge | tara | `0-351:3` | agora-bridge-srv | `~/agora-bridge` | `bash` | bash (~/agora-bridge): [2026-10-09 19:52:08 +0200] [897417] [INFO] Handling signal: winch | `become tara 0-351:3` |
 | agora-bridge | tara | `0-351:8` | playlist-gen | `~/agora-bridge` | `node` | node (~/agora-bridge): ~/agora-bridge (main*) no sandbox (see /docs) Auto (Gemini 3) /model \| 350.3 MB | `become tara 0-351:8` |
-| agora-server | tara | `0-351:6` | agora-server-srv | `~/agora-server` | `bash` | bash (~/agora-server): .127.199.94 - - [20/Dec/2026 17:07:06] "GET /u/neil/outbox HTTP/1.0" 200 - | `become tara 0-351:6` |
+| agora-server | tara | `0-351:6` | agora-server-srv | `~/agora-server` | `bash` | bash (~/agora-server): 21.226.42 - - [20/Dec/2026 17:08:56] "GET / HTTP/1.0" 200 - | `become tara 0-351:6` |
 | agora-server | tara | `0-351:19` | vim-2026-02-28 | `~/agora-server` | `bash` | bash (~/agora-server): ~/garden/2026-02-28.md 3,17 All | `become tara 0-351:19` |
 | agora-server | tara | `0-351:76` | opencode 0 | `~/agora-server` | `opencode` | opencode (~/agora-server): /home/flancian/agora-server 362.5K (36%) · $0.58 ctrl+p commands | `become tara 0-351:76` |
 | agora-server | tara | `agy:14` | semantic-search | `~/agora-server` | `agy` | Agora Semantic Search V2 — hello my friend! could we work on [[semantic search]] for the Agora? please find other conversations we've had... | `become tara agy:14` |
 | agora-server | tara | `agy:43` | agora-srv-cli | `~/agora-server` | `agy` | hello my friend! we've been working as Antigravity since today; until now we were using Gemini CLI. there's a handoff in gemini/, please... | `become tara agy:43` |
 | agora-server | tara | `agy:90` | nagora-spatial | `~/agora-server` | `agy` | Friendly Casual Greeting | `become tara agy:90` |
 | agora-server | tara | `agy:115` | agora-openrouter | `~/agora-server` | `agy` | OpenRouter Python API Script | `become tara agy:115` |
-| anagora.org | tara | `agy:1` | anagora.org | `~` | `agy` | Investigating Anagora.org Worker Load — anagora.org is very slow, could you please log into [[thecla]] and see why the workers are pegged... | `become tara agy:1` |
+| anagora.org | tara | `agy:1` | anagora.org | `~` | `agy` | Investigating Anagora.org Worker Load | `become tara agy:1` |
 | anita | tara | `0-351:97` | anita | `~` | `agy` | Custom Christmas Book For Anita | `become tara 0-351:97` |
 | bargallo-project | paramita | `0:22` | bargallo-project | `~` | `agy` | Swaylock Crash VNC Error — quise meterme por vnc y veo la pantalla roja de swaylock having crashed, podrías fijarte qué pasó por favor? | `become paramita 0:22` |
 | beeper-clipboard | tara | `agy:28` | beeper-clipboard | `~` | `agy` | Beeper Paste Bug Six Digit Number — I have the weirdest bug *only with beeper*, in two computers. sometimes when I try to paste into beep... | `become tara agy:28` |
@@ -130,7 +130,7 @@
 | nix chromium! | tara | `0-351:158` | nix chromium! | `~` | `bash` | bash (~): flancian@tara:~$ Gdk-Message: 20:07:35.380: Error reading events from display: Broken pipe | `become tara 0-351:158` |
 | nix-chezmoi | tara | `agy:162` | nix-chezmoi | `/` | `agy` | Installing Nix On Linux Mint — hello my friend! could we install nix as package manager in this computer, teaching me the process, and th... | `become tara agy:162` |
 | nix-neovim-setup | paramita | `0:9` | nix-neovim-setup | `~` | `agy` | Install Nix Package Manager | `become paramita 0:9` |
-| opencode 1 | tara | `0-351:78` | opencode 1 | `~` | `opencode` | opencode (~): ⬝■■■■■■⬝ esc interrupt 22.7K (2%) · $0.00 ctrl+p commands • OpenCode 1.18.35 | `become tara 0-351:78` |
+| opencode 1 | tara | `0-351:78` | opencode 1 | `~` | `opencode` | opencode (~): /home/flancian 47.6K (5%) · $0.01 ctrl+p commands • OpenCode 1.18.35 | `become tara 0-351:78` |
 | Pictures | tara | `0-351:11` | bash | `~/Pictures/2026-10/2026-10-03` | `bash` | bash (~/Pictures/2026-10/2026-10-03): (pix:1651460): GLib-GIO-CRITICAL **: 23:45:28.324: file ../../../gio/gfileinfo.c: line 1632 (g_file... | `become tara 0-351:11` |
 | Pictures | tara | `0-351:79` | bash | `~/Pictures` | `bash` | bash (~/Pictures): adding: michael-lea-wedding/DSCF8918.JPG (stored 0%) | `become tara 0-351:79` |
 | Pictures | tara | `agy:160` | photos-pix-select | `~/Pictures/2026-10` | `agy` | Linux Image Viewer Alternatives — hi there! we had a conversation some time ago where you recommended pix for image processing/selection... | `become tara agy:160` |
