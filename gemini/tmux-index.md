@@ -1,6 +1,6 @@
 # Tmux Window Index
 
-- **Updated**: 2026-12-20T16:09:30Z
+- **Updated**: 2026-12-20T16:10:31Z
 - **Hosts**: `tara` (123), `paramita` (40)
 - **Total unique windows**: 163 (163 pending LLM summary)
 
@@ -8,7 +8,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | agora-bridge | tara | `0-351:3` | agora-bridge-srv | `~/agora-bridge` | `bash` | bash (~/agora-bridge): [2026-10-09 19:52:08 +0200] [897417] [INFO] Handling signal: winch | `become tara 0-351:3` |
 | agora-bridge | tara | `0-351:8` | playlist-gen | `~/agora-bridge` | `node` | node (~/agora-bridge): ~/agora-bridge (main*) no sandbox (see /docs) Auto (Gemini 3) /model \| 350.3 MB | `become tara 0-351:8` |
-| agora-server | tara | `0-351:6` | agora-server-srv | `~/agora-server` | `bash` | bash (~/agora-server): 21.226.42 - - [20/Dec/2026 17:08:56] "GET / HTTP/1.0" 200 - | `become tara 0-351:6` |
+| agora-server | tara | `0-351:6` | agora-server-srv | `~/agora-server` | `bash` | bash (~/agora-server): 21.226.42 - - [20/Dec/2026 17:09:56] "GET / HTTP/1.0" 200 - | `become tara 0-351:6` |
 | agora-server | tara | `0-351:19` | vim-2026-02-28 | `~/agora-server` | `bash` | bash (~/agora-server): ~/garden/2026-02-28.md 3,17 All | `become tara 0-351:19` |
 | agora-server | tara | `0-351:76` | opencode 0 | `~/agora-server` | `opencode` | opencode (~/agora-server): /home/flancian/agora-server 362.5K (36%) · $0.58 ctrl+p commands | `become tara 0-351:76` |
 | agora-server | tara | `agy:14` | semantic-search | `~/agora-server` | `agy` | Agora Semantic Search V2 — hello my friend! could we work on [[semantic search]] for the Agora? please find other conversations we've had... | `become tara agy:14` |
@@ -64,7 +64,7 @@
 | general | paramita | `0:35` | bash | `~` | `bash` | bash (~): kiflancian@paramita:~$ killall chromium | `become paramita 0:35` |
 | general | paramita | `0:38` | bash | `~` | `bash` | bash (~): 👋 Exiting playmidi. Keep playing! | `become paramita 0:38` |
 | general | paramita | `0:40` | bash | `~` | `bash` | bash in ~ | `become paramita 0:40` |
-| general | tara | `0-351:1` | bash | `~` | `python3` | python3 (~): flancian@tara:~$ tmux-index | `become tara 0-351:1` |
+| general | tara | `0-351:1` | bash | `~` | `python3` | python3 (~): flancian@tara:~$ tmux-index --all | `become tara 0-351:1` |
 | general | tara | `0-351:4` | ssh | `~` | `ssh` | ssh (~): Are you sure you want to continue connecting (yes/no/[fingerprint])? | `become tara 0-351:4` |
 | general | tara | `0-351:9` | bash | `~` | `bash` | bash in ~ | `become tara 0-351:9` |
 | general | tara | `0-351:10` | bash | `~` | `bash` | bash (~): flancian@patera:~$ sshclient_loop: send disconnect: Broken pipe | `become tara 0-351:10` |
