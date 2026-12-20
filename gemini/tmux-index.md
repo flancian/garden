@@ -1,6 +1,6 @@
 # Tmux Window Index
 
-- **Updated**: 2026-12-20T16:13:57Z
+- **Updated**: 2026-12-20T16:31:23Z
 - **Hosts**: `tara` (123), `paramita` (40)
 - **Total unique windows**: 163 (0 pending LLM summary)
 
@@ -17,11 +17,12 @@
 | agora-server | tara | `0-351:91` | bash | `~` | `bash` | Editing user systemd unit agora-server.service | `become tara 0-351:91` |
 | agora-server | tara | `agy:14` | semantic-search | `~/agora-server` | `agy` | Agora semantic search v2, FTS5/autocomplete, and anagora.org slowdown checks | `become tara agy:14` |
 | agora-server | tara | `agy:43` | agora-srv-cli | `~/agora-server` | `agy` | First Antigravity session, node search fixes, and codifying review skills | `become tara agy:43` |
+| agora/swarm | tara | `0-351:1` | agy | `~` | `agy` | Swarm mode: reviewing tmux sessions & fixing flan.agor.ai errors/navbar | `become tara 0-351:1` |
 | agy | tara | `0-351:86` | agy | `~` | `agy` | agy session in ~ (draft prompt: let's please fix) | `become tara 0-351:86` |
 | agy | tara | `0-351:92` | agy | `~` | `agy` | agy session in ~ (asking about window 83 endoscope) | `become tara 0-351:92` |
 | agy-idle | tara | `0-351:81` | idle-agy-2866 | `~` | `bash` | Exited agy session (2866dc6c) ready to resume | `become tara 0-351:81` |
 | agy/idle | tara | `0-351:41` | idle-agy-8477 | `~` | `bash` | Idle agy session 8477e47f (HTTP signatures / user data preservation) | `become tara 0-351:41` |
-| anagora.org | tara | `agy:1` | anagora.org | `~` | `agy` | Investigating anagora.org worker load/embeddings and tmux-index rescan command | `become tara agy:1` |
+| anagora.org | tara | `agy:1` | anagora.org | `~` | `agy` | Investigating anagora.org embeddings load & tmux-index --full rescan | `become tara agy:1` |
 | anita | tara | `0-351:97` | anita | `~` | `agy` | Create custom A5 Christmas book for Anita based on Bargallo process | `become tara 0-351:97` |
 | audio/qt | paramita | `0:26` | bash | `~` | `bash` | Bash shell with QtWayland and JACK audio I/O warnings | `become paramita 0:26` |
 | auth/pam | tara | `0-351:47` | bash | `~` | `bash` | PAM authentication failures (pam_authenticate error 6), terminated | `become tara 0-351:47` |
@@ -90,7 +91,7 @@
 | mid | paramita | `0:15` | bash | `~/mid` | `bash` | Bash shell in ~/mid | `become paramita 0:15` |
 | mid | paramita | `0:37` | bash | `~/mid` | `bash` | Bash shell in ~/mid after exiting playmidi | `become paramita 0:37` |
 | midi/beeper | paramita | `0:29` | agy | `~` | `agy` | Fixing python-rtmidi for randomidi/playmidi, Pixel 9, Beeper clipboard | `become paramita 0:29` |
-| minecraft | tara | `0-351:67` | agy | `~` | `agy` | Troubleshoot Minecraft server plugins on hypatia, patera & agor.ai | `become tara 0-351:67` |
+| minecraft | tara | `0-351:67` | agy | `~` | `agy` | Troubleshooting Minecraft server plugins & niece connection on agor.ai | `become tara 0-351:67` |
 | minecraft/hypatia | tara | `0-351:116` | ssh-hypatia-3 | `~` | `bash` | SSH to hypatia showing flancian-mc-1 crash (exit code 70) | `become tara 0-351:116` |
 | minimeters | paramita | `0:2` | agy | `~` | `agy` | MiniMeters spectrogram orientation, Nix audio tools, protopian ideas repo | `become paramita 0:2` |
 | MiniMeters | tara | `0-351:57` | MiniMeters | `~` | `MiniMeters` | MiniMeters audio visualizer running (Default Quad preset) | `become tara 0-351:57` |
@@ -152,11 +153,10 @@
 | swaylock | paramita | `0:19` | agy | `~` | `agy` | Fixing monitor-off SWAYSOCK wrapper and Ubuntu upgrade popup | `become paramita 0:19` |
 | swaylock | paramita | `0:22` | bargallo-project | `~` | `agy` | Troubleshooting swaylock crash over VNC and updating package | `become paramita 0:22` |
 | swaylock | tara | `0-351:75` | agy | `~` | `agy` | Fix swaylock lockout and red screen bug; switch from nix to apt | `become tara 0-351:75` |
-| system/hypatia | tara | `0-351:65` | agy | `~` | `agy` | System state review: swap, hedgedoc docker, hypatia prune & zombies | `become tara 0-351:65` |
+| system/hypatia | tara | `0-351:65` | agy | `~` | `agy` | System review: swap, hedgedoc docker migration & hypatia spam prune | `become tara 0-351:65` |
 | tesla-coil-sgmk | tara | `agy:32` | tesla-coil-sgmk | `~` | `agy` | SGMK/Bitwäscherei handheld Tesla coil gun physics and isoprop engine spark plug | `become tara agy:32` |
 | thecla | tara | `0-351:58` | bash | `~` | `bash` | SSH to thecla running sudo usermod -a -G adm flancian; disconnected | `become tara 0-351:58` |
 | thecla-bots | tara | `0-351:59` | agy | `~` | `agy` | Troubleshoot Mastodon bot high CPU and review bots on thecla | `become tara 0-351:59` |
-| tmux-index | tara | `0-351:1` | bash | `~` | `bash` | Running tmux-index --all to update ~/garden/gemini/tmux-index.md | `become tara 0-351:1` |
 | tmux-restore | paramita | `0:21` | agy | `~` | `agy` | Saving tmux state and restore manifest before Ubuntu upgrade reboot | `become paramita 0:21` |
 | trip-planning | paramita | `0:6` | trip planning | `~` | `agy` | Sunnyvale and Taiwan trip planning, Nanjing Fuxing hotels, rclone setup | `become paramita 0:6` |
 | tubingen | paramita | `0:39` | agy | `~` | `agy` | Reviewing research notes on Tubingen | `become paramita 0:39` |
