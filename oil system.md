@@ -15,3 +15,5 @@
     - with the pressure it is a waste of money, waste of space/rigidness 
     - if you overshoot the flow, you have to have some return because the turbocharger will overflow
 - if the motor is integrated
+    - 180 psi would be acceptable
+    - 10l a liter should be the max
