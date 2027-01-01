@@ -6,3 +6,4 @@
 - constraints kick in
 - [[pressure flow curves]]
     - ideally above 50 psi at 2l/min
+- a lot of pump makers state a pressure and flow but unless you see this in a dragram, you can't believe them
