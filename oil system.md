@@ -12,5 +12,6 @@
 - a lot of pump makers state a pressure and flow but unless you see this in a dragram, you can't believe them
     - we need a diagram, batteries also have a diagram
 - Q: what happens if we overshoot?
-    - was of money, waste of space/rigidness 
+    - with the pressure it is a waste of money, waste of space/rigidness 
     - if you overshoot the flow, you have to have some return because the turbocharger will overflow
+- if the motor is integrated
