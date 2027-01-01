@@ -23,3 +23,6 @@
 - current is the flow
 - voltage is the pressure
 - J: if you insulate it. but you can't believe that if you control the current you will control the flow. the motor doesn't preserve the metaphor.
+    - generally for the control of the pump, the flow is controlled by the voltage 
+        - (rpm)
+    - current controls the torque in general
