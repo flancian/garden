@@ -3,7 +3,11 @@
     - related to/same principle than electricity
     - high open voltage -> if you make a short circuit, there is a short circuit current but it can't be used but power is 0. different operating points.
     - same as pressure and flow
+- if you have nothing connected to a battery, 
+    - if you short circuit, there is no voltage and it's also useless
+    - you need X to extract Y
 - constraints kick in
 - [[pressure flow curves]]
     - ideally above 50 psi at 2l/min
 - a lot of pump makers state a pressure and flow but unless you see this in a dragram, you can't believe them
+    - we need a diagram, batteries also have a diagram
