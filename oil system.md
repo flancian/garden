@@ -1,3 +1,4 @@
+- motor
 - pump has rpm and torque
 - constraints kick in
 - [[pressure flow curves]]
