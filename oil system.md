@@ -19,10 +19,12 @@
     - 180 psi would be acceptable
     - 10l a liter should be the max
 - for flow, it is important to understand that [[you shouldn't believe you can reduce the flow]]
-- voltage and current
-- current is the flow
-- voltage is the pressure
+- [[voltage and current]]:
+    * [[Sergio]]:
+        + [[current]] is the [[flow]]
+        + [[voltage]] is the [[pressure]]
 - J: if you insulate it. but you can't believe that if you control the current you will control the flow. the motor doesn't preserve the metaphor.
     - generally for the control of the pump, the flow is controlled by the voltage 
         - (rpm)
     - current controls the torque in general
+- [[flare fittings]]
