@@ -11,3 +11,5 @@
     - ideally above 50 psi at 2l/min
 - a lot of pump makers state a pressure and flow but unless you see this in a dragram, you can't believe them
     - we need a diagram, batteries also have a diagram
+- Q: what happens if we overshoot?
+    - was of money, waste of space/rigidness 
