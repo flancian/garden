@@ -28,3 +28,6 @@
         - (rpm)
     - current controls the torque in general
 - [[flare fittings]]
+- [[pipes]]:
+    * resistance against [[hot motor oil]]
+    * stainless braided PTFE hose
