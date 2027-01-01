@@ -1,5 +1,6 @@
 - motor
 - pump has rpm and torque
+    - related to/same principle than electricity
 - constraints kick in
 - [[pressure flow curves]]
     - ideally above 50 psi at 2l/min
