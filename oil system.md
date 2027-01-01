@@ -19,3 +19,6 @@
     - 180 psi would be acceptable
     - 10l a liter should be the max
 - for flow, it is important to understand that [[you shouldn't believe you can reduce the flow]]
+- voltage and current
+- current is the flow
+- voltage is the pressure
