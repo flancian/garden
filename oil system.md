@@ -1,0 +1,4 @@
+- pump has rpm and torque
+- constraints kick in
+- [[pressure flow curves]]
+    - ideally above 50 psi and 2l/min
