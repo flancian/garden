@@ -1,5 +1,5 @@
 - motor
-- pump has rpm and torque
+- pump has rpm and torque, dictate the pressure and flow
     - related to/same principle than electricity
     - high open voltage -> if you make a short circuit, there is a short circuit current but it can't be used but power is 0. different operating points.
     - same as pressure and flow
