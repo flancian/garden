@@ -5,6 +5,7 @@
   - #miro https://miro.com/app/board/uXjVL-azEBw=/
   - #folder https://share.mayfirst.org/apps/files/files/49623486?dir=/Ekumen
   - #2027 https://share.mayfirst.org/apps/files/files/49623462?dir=/Ekumen&openfile=true
+  - #form https://share.mayfirst.org/apps/files/files/49625890?dir=/Ekumen&openfile=true
 - a [[coalition]].
   - in some of [[Ursula K. Le Guin]]'s work
 - we demoed the Agora using [[Ekumen]] on [[2025-08-01]] with [[Eduardo Mercovich]] :D
